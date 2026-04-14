@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flow Analyzer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      /* ── CoreConductor Theme Tokens ── */
+      :root {
+        --cc-bg-base: #c5c9d0; --cc-bg-panel: #cdd1d8; --cc-bg-card: #d8dbe1;
+        --cc-bg-elevated: #e2e5ea; --cc-bg-hover: #b5b9c2;
+        --cc-border-subtle: #b8bcc4; --cc-border: #a8adb6; --cc-border-strong: #969ba5;
+        --cc-text-primary: #1e232b; --cc-text-secondary: #3a404a;
+        --cc-text-muted: #636a76; --cc-text-faint: #7d8491;
+        --cc-blue-600: #1b6ad4; --cc-blue-500: #2b7de9; --cc-blue-400: #4a9eff;
+        --cc-blue-glow: rgba(43,125,233,0.12);
+        --cc-error: #d43030; --cc-error-bg: rgba(212,48,48,0.1);
+        --cc-font-display: "Exo 2", sans-serif;
+        --cc-font-body: "Plus Jakarta Sans", sans-serif;
+        --cc-font-mono: "IBM Plex Mono", monospace;
+      }
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: var(--cc-font-body); background: var(--cc-bg-base); color: var(--cc-text-secondary); }
+      #root { width: 100%; height: 100vh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

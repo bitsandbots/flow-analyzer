@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Python
+*.pyc
+__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Release packages
+releases/
+
+# Session logs (local only)
+session-ses_*.md
+2026-*-local-command-*.txt
+.remember/
